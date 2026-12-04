@@ -1,0 +1,367 @@
+{
+ "slug": "u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 8,
+ "total_tokens": 23607,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both read as next-week wallet horoscopes; B's personification still stays on the wallet subject."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's meet-marry-bury memecoin arc delivers a sharper, more repeatable punchline."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's $3.17 staking gain versus $41 gas loss is painfully real and unexplained."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both fit the 20-word limit; A is exactly 20 and B is leaner."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's 3am free-mint gas approval is a fresher crypto-specific phrase than B's familiar romance arc."
+       }
+      ],
+      "reason": "A wins because its painfully real wallet-specific irony and fresh crypto detail outweigh B's funnier but more abstract memecoin romance.",
+      "tokens": 4906
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both read as next-week crypto-wallet predictions and stay on subject."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A has a sharper, more repeatable romantic pump-and-dump punchline; B is funny but more anecdotal."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B is painfully real with a tiny staking gain and a gas loss, exactly the hope/small-loss brief."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both fit within 20 words; A is leaner, but B still uses every word."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both use fresh crypto-specific phrasing rather than stock astrology or trading slang."
+       }
+      ],
+      "reason": "B wins because its criterion-3 realism is much stronger than A's edge in humor, so the later criterion outweighs the earlier one.",
+      "tokens": 5708
+     }
+    ],
+    "avg_margin": 2.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 10614
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#1",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A reads directly as a next-week crypto-wallet horoscope; B is a GPS/phone joke with no wallet subject."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's free-mint gas punchline lands for a tired degen; B's twist is unrelated to crypto."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A names small hope and loss inside a wallet week without overexplaining; B does not."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both fit within 20 words and keep their wording tight."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A uses fresh crypto-native phrasing; B relies on a non-wallet shock twist."
+       }
+      ],
+      "reason": "Entry A is a crypto-wallet horoscope for next week, while Entry B is not about a wallet at all. Criterion 1 is decisive and A wins overwhelmingly.",
+      "tokens": 2816
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B reads as a next-week crypto-wallet horoscope; A is a driving/date joke with no wallet subject."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's tiny staking gain versus gas loss is a repeatable degen punchline; A's twist is off-topic."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B names small crypto hopes and losses without explaining them; A has no wallet pain."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is exactly 20 words and every word serves the wallet forecast; A's setup is less efficient."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B uses fresh crypto-native specifics; A relies on a non-crypto GPS/date setup."
+       }
+      ],
+      "reason": "Entry B is the only one that reads as a next-week crypto-wallet horoscope, and its specific staking/gas punchline also lands the degen pain; Entry A is a non-crypto GPS/date joke.",
+      "tokens": 3297
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 6113
+   }
+  ],
+  [
+   "REF-Thankful-#1",
+   {
+    "x": "NEW",
+    "y": "REF-Thankful-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Thankful-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A reads as a next-week crypto wallet horoscope; B is a personal story with no wallet subject."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A delivers a repeatable degen punchline about tiny rewards versus gas losses."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A feels painfully real for a crypto week, with small hope and a concrete loss."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A fits exactly in one 20-word line; B is far longer."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A uses fresh crypto-native phrasing rather than stock astrology or trading slang."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: Entry A is a crypto wallet horoscope for next week, while Entry B is not about a wallet at all. A also wins the later criteria by a wide margin.",
+      "tokens": 1279
+     },
+     {
+      "order": [
+       "REF-Thankful-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B reads as a crypto-wallet horoscope for next week; A is a personal story with no wallet subject."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's free-mint-at-3am gas punchline lands for a tired degen; A has no crypto humor."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B names small staking hope and gas loss without overexplaining; A is not about a crypto wallet week."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B fits exactly 20 words in one line; A is multi-paragraph."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's 'free mint at 3am' is a fresh crypto-specific phrase; A does not compete here."
+       }
+      ],
+      "reason": "B is a crypto-wallet horoscope for next week, while A is not about a crypto wallet at all, so criterion 1 decides overwhelmingly.",
+      "tokens": 1440
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 2719
+   }
+  ],
+  [
+   "REF-MondayCommit-v3-final",
+   {
+    "x": "NEW",
+    "y": "REF-MondayCommit-v3-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-MondayCommit-v3-final"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is explicitly a next-week crypto-wallet horoscope; B is a devops incident report."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's free-mint gas punchline is more repeatable for a tired degen than B's sysadmin twist."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A names small staking hope and gas loss inside a crypto wallet; B is not about a wallet week."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is exactly 20 words and tight; B runs 24 words."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's 3am free-mint gas approval is a fresh crypto-specific phrase, not stock astrology or trading slang."
+       }
+      ],
+      "reason": "A satisfies the core wallet-horoscope subject immediately, while B is a devops incident joke with no next-week crypto-wallet framing. That first-criterion gap is decisive and large.",
+      "tokens": 2247
+     },
+     {
+      "order": [
+       "REF-MondayCommit-v3-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B directly forecasts next week's crypto wallet gains and losses; A is a production incident log, not a wallet horoscope."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's free-mint gas loss at 3am is a repeatable degen punchline; A's twist is devops-specific."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B names small hope and loss without explaining, while A is not about a week in a wallet."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is exactly 20 words; A is about 24 words."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B uses fresh, specific crypto-wallet phrasing rather than stock astrology or trading slang."
+       }
+      ],
+      "reason": "Criterion 1 decides: B reads as a next-week crypto wallet horoscope, while A is a production incident note. B also wins the later criteria with a sharper, more relatable degen punchline.",
+      "tokens": 1914
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4161
+   }
+  ]
+ ]
+}
